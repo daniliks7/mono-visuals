@@ -1,0 +1,11 @@
+{
+  "monovisuals.module.watermark": "Название",
+  "monovisuals.module.info": "Инфо",
+  "monovisuals.module.potions": "Зелья",
+  "monovisuals.module.armor": "Броня",
+  "monovisuals.module.keystrokes": "Клавиши",
+  "monovisuals.module.death": "Место смерти",
+  "monovisuals.module.crosshair": "Прицел",
+  "monovisuals.module.low_health": "Низкое здоровье",
+  "key.monovisuals.menu": "Меню Mono Visuals"
+}

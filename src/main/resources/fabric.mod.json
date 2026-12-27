@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "monovisuals",
+  "version": "${version}",
+  "name": "Mono Visuals",
+  "description": "Минималистичный HUD и визуальные эффекты. Только клиент.",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["dev.monovisuals.MonoVisuals"]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}

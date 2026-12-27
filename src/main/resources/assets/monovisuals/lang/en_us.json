@@ -1,0 +1,11 @@
+{
+  "monovisuals.module.watermark": "Watermark",
+  "monovisuals.module.info": "Info",
+  "monovisuals.module.potions": "Potions",
+  "monovisuals.module.armor": "Armor",
+  "monovisuals.module.keystrokes": "Keystrokes",
+  "monovisuals.module.death": "Death point",
+  "monovisuals.module.crosshair": "Crosshair",
+  "monovisuals.module.low_health": "Low health",
+  "key.monovisuals.menu": "Mono Visuals menu"
+}
